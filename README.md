@@ -1,4 +1,4 @@
-# FormFit AI
+# Kinesi
 
 ## How to run the app
 
