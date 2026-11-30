@@ -1,0 +1,30 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "isGuest", "order": "ASCENDING" },
+        { "fieldPath": "totalPoints", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "isGuest", "order": "ASCENDING" },
+        { "fieldPath": "totalReps", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "isGuest", "order": "ASCENDING" },
+        { "fieldPath": "weekStartDate", "order": "ASCENDING" },
+        { "fieldPath": "weeklyReps", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

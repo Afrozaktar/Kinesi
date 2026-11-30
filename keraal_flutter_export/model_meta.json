@@ -1,0 +1,85 @@
+{
+  "input": {
+    "shape": [
+      1,
+      60,
+      17,
+      2
+    ],
+    "dtype": "float32",
+    "layout": "[batch, frame, joint, (x, y)]",
+    "units": "pixels of the camera image, x to the right, y downwards, one shared scale for x and y. Do NOT divide by image width/height.",
+    "note": "Hip centring and torso scaling happen inside the model."
+  },
+  "joints_in_order": [
+    "nose",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle",
+    "left_heel",
+    "right_heel",
+    "left_foot_index",
+    "right_foot_index"
+  ],
+  "mediapipe_landmark_indices": [
+    0,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "frames": 60,
+  "exercise_model": {
+    "file": "keraal_exercise.tflite",
+    "classes": [
+      "CTK",
+      "ELK",
+      "RTK"
+    ]
+  },
+  "correctness_model": {
+    "file": "keraal_correctness.tflite",
+    "classes": [
+      "correct",
+      "incorrect"
+    ]
+  },
+  "training": {
+    "groups": [
+      "1A",
+      "2A"
+    ],
+    "recordings_exercise": 244,
+    "recordings_correctness": 163,
+    "annotator_mode": "agree",
+    "cv_exercise_accuracy": 0.943,
+    "cv_correctness_accuracy": 0.853,
+    "exercise_only_baseline": 0.693
+  },
+  "typical_recording_frames": {
+    "median": 354,
+    "min": 51,
+    "max": 676
+  }
+}

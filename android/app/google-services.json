@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "615986307443",
+    "project_id": "ai-app-381a1",
+    "storage_bucket": "ai-app-381a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615986307443:android:25e79f3c8c4bd867b3e506",
+        "android_client_info": {
+          "package_name": "com.example.formfit_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "615986307443-u400g0m41lfu3u0je1296qgo8lfodkqs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.formfit_ai",
+            "certificate_hash": "72f65229f625d8e163921d727a88d44783f37f02"
+          }
+        },
+        {
+          "client_id": "615986307443-ilpb5hpeemj5mi7r51uvue7866kg4mj3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqhI8Xqdl14NysR-9YSdzMBnxDU_FWnFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "615986307443-ilpb5hpeemj5mi7r51uvue7866kg4mj3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "615986307443-85qf8tatlml96lb43upif7djl5fosfu1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.formfitAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
